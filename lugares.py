@@ -60,7 +60,7 @@ SEL = {
                'swimming_area swimming_pool water_park bowling_alley dog_park fitness_station golf_course '
                'horse_riding miniature_golf playground',
     'man_made': 'lighthouse water_tap water_well',
-    'natural': 'beach cave_entrance spring peak volcano hill',
+    'natural': 'beach cave_entrance spring peak volcano hill ridge',
     'railway': 'station',
     'shop': '*',
     'sport': '*',
@@ -140,7 +140,7 @@ CORE = {
                 'dive_centre': named},
     'man_made': {'water_tap': drinkable, 'water_well': drinkable, 'lighthouse': always},
     'natural': {'spring': drinkable, 'beach': named, 'cave_entrance': named,
-                'peak': named, 'volcano': named, 'hill': named},
+                'peak': named, 'volcano': named, 'hill': named, 'ridge': named},
     'water': {'lake': named, 'reservoir': named},
     'waterway': {'waterfall': always},
     'leisure': {'swimming_area': always,
